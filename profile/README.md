@@ -5,7 +5,7 @@
 <h3 align="center">Every coding agent you run, in one window.</h3>
 
 <p align="center">
-  Codealong is a free, open-source app for macOS and Linux that puts every Claude Code, Codex,
+  Codealong is a free, source-available app for macOS and Linux that puts every Claude Code, Codex,
   OpenCode, Antigravity and Cursor session, on every account and machine you have, in one window:
   which ones need you, which are working, and which are done. Type a prompt and it goes to the
   agent already on that work, or to a free worktree on the account with room.
